@@ -1,0 +1,152 @@
+<html>
+  <head>
+    <title>Table</title>
+    <meta charset="utf-8" />
+    <style>
+      /* Table layout */
+      body {
+        font-family: "Segoe UI", Roboto, Arial, sans-serif;
+        background: #f4f7fb;
+        margin: 24px;
+        color: #222;
+      }
+
+      table {
+        border-collapse: collapse;
+        width: 100%;
+        max-width: 900px;
+        margin: 0 auto;
+        background: #fff;
+        box-shadow: 0 4px 12px rgba(16, 24, 40, 0.06);
+        overflow: hidden;
+      }
+
+      th,
+      td {
+        padding: 10px 12px;
+        border: 1px solid #e6eef6;
+        text-align: left;
+        vertical-align: middle;
+        font-size: 14px;
+      }
+
+      th {
+        background: linear-gradient(180deg, #2e6da4, #1f4f77);
+        color: #fff;
+        font-weight: 600;
+        text-transform: capitalize;
+      }
+
+      tbody tr:nth-child(odd) td {
+        background: #ffffff;
+      }
+
+      tbody tr:nth-child(even) td {
+        background: #f7fbff;
+      }
+
+      /* Emphasize the day column and schedule times */
+      th[rowspan],
+      td[rowspan],
+      td:first-child,
+      th:first-child {
+        font-weight: 700;
+        width: 18%;
+      }
+
+      td:nth-child(2),
+      td:nth-child(3) {
+        white-space: nowrap;
+        width: 14%;
+      }
+
+      /* Topic column stretches */
+      td:nth-last-child(1) {
+        width: 48%;
+      }
+
+      /* Responsive: stack rows on narrow screens */
+      @media (max-width: 600px) {
+        table,
+        thead,
+        tbody,
+        th,
+        td,
+        tr {
+          display: block;
+        }
+
+        th {
+          display: none;
+        }
+
+        tr {
+          margin-bottom: 12px;
+          border: 1px solid #e6eef6;
+          border-radius: 6px;
+          overflow: hidden;
+        }
+
+        td {
+          display: flex;
+          justify-content: space-between;
+          padding: 8px 10px;
+          border: none;
+          border-bottom: 1px solid #eef6ff;
+        }
+
+        td:last-child {
+          border-bottom: 0;
+        }
+      }
+    </style>
+  </head>
+  <body>
+    <table border="1">
+      <tbody>
+        <tr>
+          <th rowspan="3">day</th>
+          <th colspan="3">seminar</th>
+        </tr>
+        <tr>
+          <td colspan="2">schedule</td>
+          <td rowspan="2">topic</td>
+        </tr>
+        <tr>
+          <td>begin</td>
+          <td>end</td>
+        </tr>
+        <tr>
+          <td rowspan="2">Monday</td>
+          <td rowspan="2">8:0 a.m</td>
+          <td rowspan="2">5:00 p.m</td>
+          <td>Introduction to XML</td>
+        </tr>
+        <tr>
+          <td>Validity: DTD and Relax NG</td>
+        </tr>
+        <tr>
+          <td rowspan="3">Tuesday</td>
+          <td>8:0 a.m</td>
+          <td>11:00 p.m</td>
+          <td>XPath</td>
+        </tr>
+        <tr>
+          <td>11:0 a.m</td>
+          <td>2:00 p.m</td>
+          <td rowspan="2">XSL Transformatics</td>
+        </tr>
+        <tr>
+          <td>2:0 p.m</td>
+          <td>5:00 p.m</td>
+        </tr>
+        <tr>
+          <td>Tuesday</td>
+          <td>8:0 a.m</td>
+          <td>12:00 p.m</td>
+          <td>XSL Formatting objects</td>
+        </tr>
+      </tbody>
+    </table>
+  </body>
+</html>

@@ -1,0 +1,342 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Form</title>
+    <style>
+      /* Global styles */
+      body {
+        font-family: "Segoe UI", Arial, sans-serif;
+        line-height: 1.6;
+        max-width: 1200px;
+        margin: 0 auto;
+        padding: 20px;
+        background: #f5f5f5;
+      }
+
+      /* Header styles */
+      .header {
+        background: white;
+        padding: 20px;
+        border-radius: 8px;
+        box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+      }
+
+      .college_heading {
+        text-align: center;
+      }
+
+      .college_heading h1 {
+        color: #1a237e;
+        margin-bottom: 10px;
+      }
+
+      .logo_image {
+        height: 130px;
+        border-radius: 8px;
+      }
+
+      /* Form styles */
+      form {
+        background: white;
+        padding: 30px;
+        border-radius: 8px;
+        box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+        margin-top: 20px;
+      }
+
+      input[type="text"],
+      input[type="email"],
+      input[type="number"],
+      input[type="date"],
+      select {
+        width: 100%;
+        padding: 8px;
+        margin: 8px 0 20px;
+        border: 1px solid #ddd;
+        border-radius: 4px;
+        box-sizing: border-box;
+      }
+
+      label {
+        font-weight: 600;
+        color: #333;
+        display: block;
+      }
+
+      /* Office use section */
+      .office_use_only {
+        background: #f8f9fa;
+        padding: 20px;
+        border-radius: 8px;
+        margin: 20px 0;
+        border: 1px dashed #ccc;
+      }
+
+      .photo_image {
+        height: 120px;
+        border: 1px solid #ddd;
+        padding: 4px;
+        background: white;
+      }
+
+      /* Table styles */
+      table {
+        width: 100%;
+        border-collapse: collapse;
+        margin: 20px 0;
+      }
+
+      th,
+      td {
+        padding: 12px;
+        border: 1px solid #ddd;
+      }
+
+      th {
+        background: #1a237e;
+        color: white;
+        text-align: left;
+      }
+
+      tr:nth-child(even) {
+        background: #f8f9fa;
+      }
+
+      /* Radio buttons */
+      input[type="radio"] {
+        margin-right: 8px;
+      }
+
+      /* Block letter notice */
+      .block_letter {
+        background: #fff3e0;
+        padding: 10px;
+        border-radius: 4px;
+        text-align: center;
+        margin: 20px 0;
+        border: 1px solid #ffe0b2;
+      }
+
+      /* Responsive design */
+      @media (max-width: 768px) {
+        .header {
+          flex-direction: column;
+          text-align: center;
+        }
+
+        .office_use_only {
+          flex-direction: column;
+          gap: 20px;
+        }
+
+        table {
+          display: block;
+          overflow-x: auto;
+        }
+      }
+      .header {
+        display: flex;
+        justify-content: space-around;
+        align-items: center;
+      }
+      .website {
+        margin-right: 130px;
+      }
+      .sex {
+        display: inline;
+      }
+    </style>
+  </head>
+  <body>
+    <header>
+      <div class="header">
+        <div class="log">
+          <a href="#"
+            ><img
+              class="logo_image"
+              src="WhatsApp Image 2025-11-07 at 8.44.33 PM.jpeg"
+              alt="abhinav iti"
+          /></a>
+        </div>
+        <div class="college_heading">
+          <h1>ABHINAV PVT. INDUSTRIAL TRAINING INSTITUTE</h1>
+          <p>
+            SUPRIYA CINEMA ROAD,NEAR OF V MART PADMA NAGAR, BETTIAH(WEST
+            CHAMPARAN) 845438
+          </p>
+          <p>
+            <span class="website"
+              >website:-
+              <a href="www.abhinaviti.com">www.abhinaviti.com</a></span
+            >
+            <span>email Id:- <a href="#">saketsuman06@gmail.com</a></span>
+          </p>
+        </div>
+      </div>
+    </header>
+
+    <main>
+      <div class="office_use_only">
+        <div>
+          <div class="addmission">Admission no:-</div>
+          <div>(For office use only)</div>
+        </div>
+
+        <div class="table">
+          <table>
+            <tr>
+              <th>Admission Form:-</th>
+            </tr>
+            <tr>
+              <td>
+                Session:- <input type="number" min="2014" max="2050" /> To
+                <input type="number" min="2014" max="2050" />
+              </td>
+            </tr>
+          </table>
+        </div>
+        <div class="imagediv">
+          <img class="photo_image" src="images.jpg" alt="photo" />
+        </div>
+      </div>
+      <p class="block_letter">
+        <b>Use Block letter In this Form</b>
+      </p>
+      <br />
+      <br />
+      <form action="#">
+        <label for="student_name">Name of The Candidate</label>
+        <input type="text" id="student_name" placeholder="Enter your name" />
+        <br />
+        <label for="Father_name">Father's Name/Fuardian Name</label>
+        <input
+          type="text"
+          id="Father_name"
+          placeholder="Enter your Father name"
+        /><br />
+        <label for="Mother_name">Mother Name</label>
+        <input
+          type="text"
+          id="Mother_name"
+          placeholder="Enter your mother name"
+        />
+        <br />
+        <label for="date">Date of Birth</label>
+        <input type="date" /> <br />
+        <label class="sex" for="sex">Sex</label>
+        <input class="sex" type="radio" name="gender" id="male" value="male" />
+        <label class="sex" for="male">Male</label>
+        <input
+          class="sex"
+          type="radio"
+          name="gender"
+          id="female"
+          value="female"
+        />
+        <label class="sex" for="female">Female</label>
+        <input
+          class="sex"
+          type="radio"
+          name="gender"
+          id="other"
+          value="other"
+        />
+        <label class="sex" for="other">Other</label><br />
+        <label for="relgion">Religion</label>
+        <select name="religion" id="relgion">
+          <option value="hindhu">Hindhu</option>
+          <option value="shikh">Shikh</option>
+          <option value="ishae">Ishae</option>
+          <option value="muslim">Muslim</option>
+        </select>
+        <br />
+        <label for="national">Nationality</label>
+        <input
+          type="text"
+          id="national"
+          placeholder="Enter your country name"
+        />
+        <br />
+        <label for="category">Category</label>
+        <select name="category" id="category">
+          <option value="gen">Gen</option>
+          <option value="obc">OBC</option>
+          <option value="ebc">EBC</option>
+          <option value="sc">SC</option>
+          <option value="st">ST</option>
+        </select>
+        <br />
+        <label for="married">Married Status</label>
+        <select name="married" id="married">
+          <option value="marred">Married</option>
+          <option value="unmarried">Unmarried</option></select
+        ><br />
+
+        <label for="address"> <b>Permament Address</b></label
+        ><br />
+        <label for="at">Village</label>
+        <input type="text" id="at" placeholder="Enter your address" /><br />
+        <label for="post">Post</label>
+        <input type="text" id="post" placeholder="Enter yur post" /><br />
+        <label for="police">Police Station</label>
+        <input
+          type="text"
+          id="police"
+          placeholder="Enter your polic station"
+        /><br />
+        <label for="block">Block</label>
+        <input type="text" id="block" placeholder="Enter your block" /><br />
+        <label for="dist">Dist</label>
+        <input type="text" id="dist" placeholder="Enter your distic" /><br />
+        <label for="state">State</label>
+        <input type="text" id="state" placeholder="Enter your state" /><br />
+        <label for="pin">Pin Code</label>
+        <input type="text" id="pin" placeholder="Enter your pin Code" /><br />
+
+        <label for="contact">Contact No</label>
+        <input
+          type="number"
+          id="contact"
+          placeholder="Enter your contact Number"
+        />
+        <br />
+        <label for="gardian_number">Guardian No</label>
+        <input
+          type="number"
+          id="gardian_number"
+          placeholder="Enter your gardian Contact number"
+        />
+        <br />
+        <label for="email">Email Id</label>
+        <input type="email" id="email" placeholder="Enter your email" /><br />
+        <label for="aadhar">Addhar</label>
+        <input type="text" id="aadhar" placeholder="Enter your aadhar number" />
+
+        <p>
+          Detail of Highest Education Qulaification(Enclose self Attestes Copies
+          of Mark sheet And Certificate)
+        </p>
+        <table>
+          <tr>
+            <th>Exam</th>
+            <th>Year of passing</th>
+            <th>School/Board/University</th>
+            <th>Full marks</th>
+            <th>Mark obtained</th>
+            <th>percentage</th>
+          </tr>
+          <tr>
+            <td>Matric</td>
+            <td><input type="number" min="2014" max="2050" /></td>
+            <td><input type="text" /></td>
+            <td><input type="text" /></td>
+            <td><input type="text" /></td>
+            <td><input type="text" /></td>
+          </tr>
+        </table>
+      </form>
+    </main>
+  </body>
+</html>
